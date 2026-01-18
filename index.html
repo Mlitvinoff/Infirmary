@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Infirmary</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes view-control-buttons">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-infirmary-queue-entrance">
+        <li class="text">Infirmary Queue Entrance</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-infirmary-queue-stairs">
+        <li class="text">Infirmary Queue Stairs</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-infirmary-entrance-gangway">
+        <li class="text">Infirmary Entrance Gangway</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-infirmary-maze-entrance">
+        <li class="text">Infirmary Maze Entrance</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-intake-1">
+        <li class="text">Intake 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-intake-2">
+        <li class="text">Intake 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-intake-3">
+        <li class="text">Intake 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-intake-4">
+        <li class="text">Intake 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-intake-5">
+        <li class="text">Intake 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-intake-6">
+        <li class="text">Intake 6</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-main-operating-room-door-hallway">
+        <li class="text">Main Operating Room Door-Hallway</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-holding-cells-entrance">
+        <li class="text">Holding Cells Entrance</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-holding-cells-1">
+        <li class="text">Holding Cells 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-holding-cells-2">
+        <li class="text">Holding Cells 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-holding-cells-3">
+        <li class="text">Holding Cells 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-operating-room-1-pic-1">
+        <li class="text">Operating Room 1 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-operating-room-1-pic-2">
+        <li class="text">Operating Room 1 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-operating-room-1-pic-3">
+        <li class="text">Operating Room 1 Pic 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-main-operating-room-1">
+        <li class="text">Main Operating Room 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-main-operating-room-2">
+        <li class="text">Main Operating Room 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-main-operating-room-3">
+        <li class="text">Main Operating Room 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-sleeping-quarters-1">
+        <li class="text">Sleeping Quarters 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-sleeping-quarters-2">
+        <li class="text">Sleeping Quarters 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-sleeping-quarters-3">
+        <li class="text">Sleeping Quarters 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-sleeping-quarters-4">
+        <li class="text">Sleeping Quarters 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="25-sleeping-quarters-5">
+        <li class="text">Sleeping Quarters 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="26-sleeping-quarters-6">
+        <li class="text">Sleeping Quarters 6</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="27-backstage-ex-hall-behind-sleeping-window-1">
+        <li class="text">Backstage Ex Hall Behind Sleeping Window 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="28-backstage-ex-hall-behind-sleeping-window-2">
+        <li class="text">Backstage Ex Hall Behind Sleeping Window 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="29-sleeping-quarters-7">
+        <li class="text">Sleeping Quarters 7</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="30-sleeping-quarters-exit">
+        <li class="text">Sleeping Quarters Exit</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="31-backstage-ex-hall-1">
+        <li class="text">Backstage Ex Hall 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="32-backstage-ex-hall-2">
+        <li class="text">Backstage Ex Hall 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="33-backstage-ex-hall-operating-room-pic-1">
+        <li class="text">Backstage Ex Hall Operating Room Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="34-backstage-ex-hall-operating-room-pic-2">
+        <li class="text">Backstage Ex Hall Operating Room Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="35-backstage-ex-hall-3">
+        <li class="text">Backstage Ex Hall 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="36-backstage-ex-hall-4">
+        <li class="text">Backstage Ex Hall 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="37-backstage-ex-hall-5">
+        <li class="text">Backstage Ex Hall 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="38-backstage-ex-hall-6">
+        <li class="text">Backstage Ex Hall 6</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="39-backstage-ex-hall-7">
+        <li class="text">Backstage Ex Hall 7</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="40-backstage-ex-hall-8">
+        <li class="text">Backstage Ex Hall 8</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="41-backstage-ex-hall-9">
+        <li class="text">Backstage Ex Hall 9</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="42-backstage-ex-hall-exit">
+        <li class="text">Backstage Ex Hall Exit</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="43-ex-hall-1">
+        <li class="text">Ex Hall 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="44-ex-hall-2">
+        <li class="text">Ex Hall 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="45-ex-hall-3">
+        <li class="text">Ex Hall 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="46-ex-hall-4">
+        <li class="text">Ex Hall 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="47-ex-hall-5">
+        <li class="text">Ex Hall 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="48-ex-hall-6">
+        <li class="text">Ex Hall 6</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="49-ex-hall-7">
+        <li class="text">Ex Hall 7</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="50-infirmary-pathway-entrance">
+        <li class="text">Infirmary Pathway Entrance</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="51-backstage-exit-stairwell-1">
+        <li class="text">Backstage Exit Stairwell 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="52-backstage-exit-stairwell-2">
+        <li class="text">Backstage Exit Stairwell 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="53-backstage-exit-stairwell-3">
+        <li class="text">Backstage Exit Stairwell 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="54-infirmary-pathway-room-1-pic-1">
+        <li class="text">Infirmary Pathway Room 1 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="55-infirmary-pathway-room-1-pic-2">
+        <li class="text">Infirmary Pathway Room 1 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="56-infirmary-pathway-room-1-pic-3">
+        <li class="text">Infirmary Pathway Room 1 Pic 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="57-infirmary-pathway-room-1-pic-4">
+        <li class="text">Infirmary Pathway Room 1 Pic 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="58-infirmary-pathway-room-1-pic-5">
+        <li class="text">Infirmary Pathway Room 1 Pic 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="59-infirmary-pathway-room-2-pic-1">
+        <li class="text">Infirmary Pathway Room 2 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="60-infirmary-pathway-room-3-pic-1">
+        <li class="text">Infirmary Pathway Room 3 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="61-infirmary-pathway-room-3-pic-2">
+        <li class="text">Infirmary Pathway Room 3 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="62-infirmary-pathway-room-3-pic-3">
+        <li class="text">Infirmary Pathway Room 3 Pic 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="63-infirmary-pathway-room-3-pic-4">
+        <li class="text">Infirmary Pathway Room 3 Pic 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="64-infirmary-pathway-room-3-pic-5">
+        <li class="text">Infirmary Pathway Room 3 Pic 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="65-infirmary-pathway-room-4-pic-1">
+        <li class="text">Infirmary Pathway Room 4 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="66-infirmary-pathway-room-4-pic-2">
+        <li class="text">Infirmary Pathway Room 4 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="67-fathom-6-hallway-2">
+        <li class="text">Fathom 6 Hallway 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="68-fathom-6-hallway-1">
+        <li class="text">Fathom 6 Hallway 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="69-fathom-6-entrance">
+        <li class="text">Fathom 6 Entrance</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="70-infirmary-pathway-room-5-pic-1">
+        <li class="text">Infirmary Pathway Room 5 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="71-infirmary-pathway-room-6-pic-1">
+        <li class="text">Infirmary Pathway Room 6 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="72-infirmary-pathway-room-6-pic-2">
+        <li class="text">Infirmary Pathway Room 6 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="73-infirmary-pathway-room-6-pic-3">
+        <li class="text">Infirmary Pathway Room 6 Pic 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="74-infirmary-pathway-room-7-pic-1">
+        <li class="text">Infirmary Pathway Room 7 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="75-infirmary-pathway-room-7-pic-2">
+        <li class="text">Infirmary Pathway Room 7 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="76-infirmary-pathway-room-7-pic-3">
+        <li class="text">Infirmary Pathway Room 7 Pic 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="77-infirmary-pathway-room-7-pic-4">
+        <li class="text">Infirmary Pathway Room 7 Pic 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="78-backstage-bathroom-hallway">
+        <li class="text">Backstage Bathroom-Hallway</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="79-infirmary-pathway-room-8-pic-1">
+        <li class="text">Infirmary Pathway Room 8 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="80-infirmary-pathway-room-8-pic-2">
+        <li class="text">Infirmary Pathway Room 8 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="81-command-center">
+        <li class="text">Command Center</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="82-infirmary-pathway-room-8-stairwell">
+        <li class="text">Infirmary Pathway Room 8 Stairwell</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="83-infirmary-pathway-room-9-entrance">
+        <li class="text">Infirmary Pathway Room 9 Entrance</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="84-infirmary-pathway-room-9-pic-1">
+        <li class="text">Infirmary Pathway Room 9 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="85-infirmary-pathway-room-9-pic-2">
+        <li class="text">Infirmary Pathway Room 9 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="86-infirmary-pathway-room-9-backstage-1">
+        <li class="text">Infirmary Pathway Room 9 Backstage 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="87-infirmary-pathway-room-9-backstage-2">
+        <li class="text">Infirmary Pathway Room 9 Backstage 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="88-infirmary-pathway-room-10-backstage-1">
+        <li class="text">Infirmary Pathway Room 10 Backstage 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="89-infirmary-pathway-room-10-backstage-2">
+        <li class="text">Infirmary Pathway Room 10 Backstage 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="90-infirmary-pathway-room-10-backstage-3">
+        <li class="text">Infirmary Pathway Room 10 Backstage 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="91-infirmary-pathway-room-10-backstage-4">
+        <li class="text">Infirmary Pathway Room 10 Backstage 4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="92-infirmary-pathway-room-10-backstage-5">
+        <li class="text">Infirmary Pathway Room 10 Backstage 5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="93-infirmary-pathway-room-10-backstage-6">
+        <li class="text">Infirmary Pathway Room 10 Backstage 6</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="94-infirmary-pathway-room-10-backstage-7">
+        <li class="text">Infirmary Pathway Room 10 Backstage 7</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="95-infirmary-pathway-room-10-backstage-8">
+        <li class="text">Infirmary Pathway Room 10 Backstage 8</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="96-infirmary-pathway-room-10-pic-1">
+        <li class="text">Infirmary Pathway Room 10 Pic 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="97-infirmary-pathway-room-10-pic-2">
+        <li class="text">Infirmary Pathway Room 10 Pic 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="98-infirmary-pathway-exit">
+        <li class="text">Infirmary Pathway Exit</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="99-infirmary-pathway-exit-gangway">
+        <li class="text">Infirmary Pathway Exit Gangway</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="100-infirmary-pathway-exit-gangway-2">
+        <li class="text">Infirmary Pathway Exit Gangway 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="101-infirmary-exit-stairs">
+        <li class="text">Infirmary Exit Stairs</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="102-bridge">
+        <li class="text">Bridge</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="103-harbor-exit">
+        <li class="text">Harbor Exit</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
